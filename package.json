@@ -1,0 +1,33 @@
+{
+  "name": "auth-log-analyzer",
+  "version": "1.0.0",
+  "description": "Analisador de logs de autenticação: lê o auth.log/secure do Linux (SSH, sudo, su) e os eventos de segurança do Windows (4624/4625/4740) e aponta força bruta, password spraying, login bem-sucedido depois de várias falhas, acesso como root e fora do horário, com gráfico, ranking de IPs e o comando para bloquear. No navegador (nada é enviado) e na linha de comando.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "analisar": "node bin/analisar-logs.js",
+    "exemplos": "node scripts/gerar-exemplos.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "bin": {
+    "analisar-logs": "bin/analisar-logs.js"
+  },
+  "author": "NullVulp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-mono": "^5.3.1",
+    "@fontsource/nunito-sans": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.1.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

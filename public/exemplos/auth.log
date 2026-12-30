@@ -1,0 +1,171 @@
+Dec  9 00:01:15 srv-app01 sshd[4111]: Invalid user ubuntu from 198.51.100.9 port 40632
+Dec  9 00:01:16 srv-app01 sshd[4112]: Failed password for invalid user ubuntu from 198.51.100.9 port 40632 ssh2
+Dec  9 00:10:53 srv-app01 sshd[4183]: Invalid user postgres from 198.51.100.9 port 31626
+Dec  9 00:10:54 srv-app01 sshd[4184]: Failed password for invalid user postgres from 198.51.100.9 port 31626 ssh2
+Dec  9 00:49:24 srv-app01 sshd[4115]: Invalid user test from 198.51.100.9 port 59527
+Dec  9 00:49:25 srv-app01 sshd[4116]: Failed password for invalid user test from 198.51.100.9 port 59527 ssh2
+Dec  9 02:09:51 srv-app01 sshd[4151]: Invalid user pi from 192.0.2.47 port 38602
+Dec  9 02:09:52 srv-app01 sshd[4152]: Failed password for invalid user pi from 192.0.2.47 port 38602 ssh2
+Dec  9 02:10:21 srv-app01 sshd[4185]: Failed password for deploy from 203.0.113.45 port 40000 ssh2
+Dec  9 02:10:42 srv-app01 sshd[4186]: Failed password for deploy from 203.0.113.45 port 40001 ssh2
+Dec  9 02:10:55 srv-app01 sshd[4187]: Failed password for deploy from 203.0.113.45 port 40002 ssh2
+Dec  9 02:11:14 srv-app01 sshd[4188]: Failed password for deploy from 203.0.113.45 port 40003 ssh2
+Dec  9 02:11:29 srv-app01 sshd[4189]: Failed password for deploy from 203.0.113.45 port 40004 ssh2
+Dec  9 02:11:41 srv-app01 sshd[4190]: Failed password for deploy from 203.0.113.45 port 40005 ssh2
+Dec  9 02:11:56 srv-app01 sshd[4191]: Failed password for deploy from 203.0.113.45 port 40006 ssh2
+Dec  9 02:12:16 srv-app01 sshd[4192]: Failed password for deploy from 203.0.113.45 port 40007 ssh2
+Dec  9 02:12:28 srv-app01 sshd[4193]: Failed password for deploy from 203.0.113.45 port 40008 ssh2
+Dec  9 02:12:46 srv-app01 sshd[4194]: Failed password for deploy from 203.0.113.45 port 40009 ssh2
+Dec  9 02:13:04 srv-app01 sshd[4195]: Failed password for deploy from 203.0.113.45 port 40010 ssh2
+Dec  9 02:13:17 srv-app01 sshd[4196]: Failed password for deploy from 203.0.113.45 port 40011 ssh2
+Dec  9 02:13:34 srv-app01 sshd[4197]: Failed password for deploy from 203.0.113.45 port 40012 ssh2
+Dec  9 02:13:52 srv-app01 sshd[4198]: Failed password for deploy from 203.0.113.45 port 40013 ssh2
+Dec  9 02:14:06 srv-app01 sshd[4199]: Failed password for deploy from 203.0.113.45 port 40014 ssh2
+Dec  9 02:14:25 srv-app01 sshd[4200]: Failed password for deploy from 203.0.113.45 port 40015 ssh2
+Dec  9 02:14:45 srv-app01 sshd[4201]: Failed password for deploy from 203.0.113.45 port 40016 ssh2
+Dec  9 02:15:03 srv-app01 sshd[4202]: Failed password for deploy from 203.0.113.45 port 40017 ssh2
+Dec  9 02:15:16 srv-app01 sshd[4203]: Failed password for deploy from 203.0.113.45 port 40018 ssh2
+Dec  9 02:15:28 srv-app01 sshd[4204]: Failed password for deploy from 203.0.113.45 port 40019 ssh2
+Dec  9 02:15:43 srv-app01 sshd[4205]: Failed password for deploy from 203.0.113.45 port 40020 ssh2
+Dec  9 02:16:01 srv-app01 sshd[4206]: Failed password for deploy from 203.0.113.45 port 40021 ssh2
+Dec  9 02:16:18 srv-app01 sshd[4207]: Failed password for deploy from 203.0.113.45 port 40022 ssh2
+Dec  9 02:16:30 srv-app01 sshd[4208]: Failed password for deploy from 203.0.113.45 port 40023 ssh2
+Dec  9 02:16:45 srv-app01 sshd[4209]: Failed password for deploy from 203.0.113.45 port 40024 ssh2
+Dec  9 02:17:05 srv-app01 sshd[4210]: Failed password for deploy from 203.0.113.45 port 40025 ssh2
+Dec  9 02:17:25 srv-app01 sshd[4211]: Failed password for deploy from 203.0.113.45 port 40026 ssh2
+Dec  9 02:17:41 srv-app01 sshd[4212]: Failed password for deploy from 203.0.113.45 port 40027 ssh2
+Dec  9 02:17:57 srv-app01 sshd[4213]: Failed password for deploy from 203.0.113.45 port 40028 ssh2
+Dec  9 02:18:12 srv-app01 sshd[4214]: Failed password for deploy from 203.0.113.45 port 40029 ssh2
+Dec  9 02:18:33 srv-app01 sshd[4215]: Failed password for deploy from 203.0.113.45 port 40030 ssh2
+Dec  9 02:18:49 srv-app01 sshd[4216]: Failed password for deploy from 203.0.113.45 port 40031 ssh2
+Dec  9 02:19:01 srv-app01 sshd[4217]: Failed password for deploy from 203.0.113.45 port 40032 ssh2
+Dec  9 02:19:14 srv-app01 sshd[4218]: Failed password for deploy from 203.0.113.45 port 40033 ssh2
+Dec  9 02:19:34 srv-app01 sshd[4219]: Failed password for deploy from 203.0.113.45 port 40034 ssh2
+Dec  9 02:19:49 srv-app01 sshd[4220]: Failed password for deploy from 203.0.113.45 port 40035 ssh2
+Dec  9 02:20:07 srv-app01 sshd[4221]: Failed password for deploy from 203.0.113.45 port 40036 ssh2
+Dec  9 02:20:28 srv-app01 sshd[4222]: Failed password for deploy from 203.0.113.45 port 40037 ssh2
+Dec  9 02:20:41 srv-app01 sshd[4223]: Failed password for deploy from 203.0.113.45 port 40038 ssh2
+Dec  9 02:21:02 srv-app01 sshd[4224]: Failed password for deploy from 203.0.113.45 port 40039 ssh2
+Dec  9 02:21:17 srv-app01 sshd[4225]: Failed password for deploy from 203.0.113.45 port 40040 ssh2
+Dec  9 02:21:29 srv-app01 sshd[4226]: Failed password for deploy from 203.0.113.45 port 40041 ssh2
+Dec  9 02:21:50 srv-app01 sshd[4227]: Failed password for deploy from 203.0.113.45 port 40042 ssh2
+Dec  9 02:22:07 srv-app01 sshd[4228]: Failed password for deploy from 203.0.113.45 port 40043 ssh2
+Dec  9 02:22:21 srv-app01 sshd[4229]: Failed password for deploy from 203.0.113.45 port 40044 ssh2
+Dec  9 02:22:39 srv-app01 sshd[4230]: Failed password for deploy from 203.0.113.45 port 40045 ssh2
+Dec  9 02:22:54 srv-app01 sshd[4231]: Failed password for deploy from 203.0.113.45 port 40046 ssh2
+Dec  9 02:23:07 srv-app01 sshd[4232]: Failed password for deploy from 203.0.113.45 port 40047 ssh2
+Dec  9 02:23:20 srv-app01 sshd[4233]: Failed password for deploy from 203.0.113.45 port 40048 ssh2
+Dec  9 02:23:37 srv-app01 sshd[4234]: Failed password for deploy from 203.0.113.45 port 40049 ssh2
+Dec  9 02:23:55 srv-app01 sshd[4235]: Failed password for deploy from 203.0.113.45 port 40050 ssh2
+Dec  9 02:24:09 srv-app01 sshd[4236]: Failed password for deploy from 203.0.113.45 port 40051 ssh2
+Dec  9 02:24:30 srv-app01 sshd[4237]: Failed password for deploy from 203.0.113.45 port 40052 ssh2
+Dec  9 02:24:45 srv-app01 sshd[4238]: Failed password for deploy from 203.0.113.45 port 40053 ssh2
+Dec  9 02:25:03 srv-app01 sshd[4239]: Failed password for deploy from 203.0.113.45 port 40054 ssh2
+Dec  9 02:25:21 srv-app01 sshd[4240]: Failed password for deploy from 203.0.113.45 port 40055 ssh2
+Dec  9 02:25:41 srv-app01 sshd[4241]: Failed password for deploy from 203.0.113.45 port 40056 ssh2
+Dec  9 02:25:53 srv-app01 sshd[4242]: Failed password for deploy from 203.0.113.45 port 40057 ssh2
+Dec  9 02:26:09 srv-app01 sshd[4243]: Failed password for deploy from 203.0.113.45 port 40058 ssh2
+Dec  9 02:26:26 srv-app01 sshd[4244]: Failed password for deploy from 203.0.113.45 port 40059 ssh2
+Dec  9 02:26:42 srv-app01 sshd[4245]: Failed password for deploy from 203.0.113.45 port 40060 ssh2
+Dec  9 02:26:54 srv-app01 sshd[4246]: Failed password for deploy from 203.0.113.45 port 40061 ssh2
+Dec  9 02:27:11 srv-app01 sshd[4247]: Failed password for deploy from 203.0.113.45 port 40062 ssh2
+Dec  9 02:27:24 srv-app01 sshd[4248]: Failed password for deploy from 203.0.113.45 port 40063 ssh2
+Dec  9 02:27:44 srv-app01 sshd[4249]: message repeated 3 times: [ Failed password for deploy from 203.0.113.45 port 40100 ssh2]
+Dec  9 02:28:09 srv-app01 sshd[4250]: Accepted password for deploy from 203.0.113.45 port 40101 ssh2
+Dec  9 02:30:03 srv-app01 sshd[4141]: Invalid user guest from 198.51.100.9 port 39178
+Dec  9 02:30:04 srv-app01 sshd[4142]: Failed password for invalid user guest from 198.51.100.9 port 39178 ssh2
+Dec  9 03:00:00 srv-app01 CRON[999]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 03:46:47 srv-app01 sshd[4133]: Invalid user test from 192.0.2.47 port 50775
+Dec  9 03:46:48 srv-app01 sshd[4134]: Failed password for invalid user test from 192.0.2.47 port 50775 ssh2
+Dec  9 04:01:42 srv-app01 sshd[4123]: Invalid user user from 192.0.2.11 port 48380
+Dec  9 04:01:43 srv-app01 sshd[4124]: Failed password for invalid user user from 192.0.2.11 port 48380 ssh2
+Dec  9 04:02:22 srv-app01 sshd[4251]: Failed password for ana from 198.51.100.77 port 41000 ssh2
+Dec  9 04:04:25 srv-app01 sshd[4252]: Failed password for marcos from 198.51.100.77 port 41000 ssh2
+Dec  9 04:06:13 srv-app01 sshd[4253]: Failed password for deploy from 198.51.100.77 port 41000 ssh2
+Dec  9 04:08:12 srv-app01 sshd[4254]: Failed password for invalid user backup from 198.51.100.77 port 41000 ssh2
+Dec  9 04:10:36 srv-app01 sshd[4255]: Failed password for invalid user financeiro from 198.51.100.77 port 41000 ssh2
+Dec  9 04:12:41 srv-app01 sshd[4256]: Failed password for invalid user suporte from 198.51.100.77 port 41000 ssh2
+Dec  9 04:14:46 srv-app01 sshd[4257]: Failed password for root from 198.51.100.77 port 41000 ssh2
+Dec  9 04:16:37 srv-app01 sshd[4258]: Failed password for ana from 198.51.100.77 port 41010 ssh2
+Dec  9 04:18:21 srv-app01 sshd[4259]: Failed password for marcos from 198.51.100.77 port 41010 ssh2
+Dec  9 04:20:19 srv-app01 sshd[4260]: Failed password for deploy from 198.51.100.77 port 41010 ssh2
+Dec  9 04:22:35 srv-app01 sshd[4261]: Failed password for invalid user backup from 198.51.100.77 port 41010 ssh2
+Dec  9 04:23:46 srv-app01 sshd[4137]: Invalid user admin from 192.0.2.47 port 57350
+Dec  9 04:23:47 srv-app01 sshd[4138]: Failed password for invalid user admin from 192.0.2.47 port 57350 ssh2
+Dec  9 04:24:51 srv-app01 sshd[4262]: Failed password for invalid user financeiro from 198.51.100.77 port 41010 ssh2
+Dec  9 04:27:19 srv-app01 sshd[4263]: Failed password for invalid user suporte from 198.51.100.77 port 41010 ssh2
+Dec  9 04:29:32 srv-app01 sshd[4264]: Failed password for root from 198.51.100.77 port 41010 ssh2
+Dec  9 04:30:39 srv-app01 sshd[4147]: Invalid user test from 203.0.113.201 port 51358
+Dec  9 04:30:40 srv-app01 sshd[4148]: Failed password for invalid user test from 203.0.113.201 port 51358 ssh2
+Dec  9 04:52:47 srv-app01 sshd[4125]: Invalid user oracle from 203.0.113.201 port 34299
+Dec  9 04:52:48 srv-app01 sshd[4126]: Failed password for invalid user oracle from 203.0.113.201 port 34299 ssh2
+Dec  9 05:05:14 srv-app01 sshd[4163]: Invalid user pi from 198.51.100.9 port 52177
+Dec  9 05:05:15 srv-app01 sshd[4164]: Failed password for invalid user pi from 198.51.100.9 port 52177 ssh2
+Dec  9 05:10:56 srv-app01 sshd[4169]: Invalid user admin from 198.51.100.140 port 39893
+Dec  9 05:10:57 srv-app01 sshd[4170]: Failed password for invalid user admin from 198.51.100.140 port 39893 ssh2
+Dec  9 05:48:47 srv-app01 sshd[4113]: Invalid user ftpuser from 192.0.2.11 port 53307
+Dec  9 05:48:48 srv-app01 sshd[4114]: Failed password for invalid user ftpuser from 192.0.2.11 port 53307 ssh2
+Dec  9 06:15:39 srv-app01 sshd[4173]: Invalid user postgres from 198.51.100.140 port 36785
+Dec  9 06:15:40 srv-app01 sshd[4174]: Failed password for invalid user postgres from 198.51.100.140 port 36785 ssh2
+Dec  9 07:46:11 srv-app01 sshd[4177]: Invalid user oracle from 198.51.100.140 port 31536
+Dec  9 07:46:12 srv-app01 sshd[4178]: Failed password for invalid user oracle from 198.51.100.140 port 31536 ssh2
+Dec  9 07:54:19 srv-app01 sshd[4181]: Invalid user user from 192.0.2.47 port 39646
+Dec  9 07:54:20 srv-app01 sshd[4182]: Failed password for invalid user user from 192.0.2.47 port 39646 ssh2
+Dec  9 08:12:05 srv-app01 sshd[4100]: Accepted publickey for ana from 10.0.20.15 port 54651 ssh2: ED25519 SHA256:xana
+Dec  9 08:25:29 srv-app01 sshd[4135]: Invalid user pi from 203.0.113.201 port 52901
+Dec  9 08:25:30 srv-app01 sshd[4136]: Failed password for invalid user pi from 203.0.113.201 port 52901 ssh2
+Dec  9 08:47:05 srv-app01 sshd[4101]: Accepted publickey for deploy from 10.0.20.30 port 51994 ssh2: ED25519 SHA256:xdeploy
+Dec  9 09:01:23 srv-app01 sshd[4165]: Invalid user admin from 192.0.2.11 port 37322
+Dec  9 09:01:24 srv-app01 sshd[4166]: Failed password for invalid user admin from 192.0.2.11 port 37322 ssh2
+Dec  9 09:03:05 srv-app01 sshd[4102]: Accepted publickey for marcos from 10.0.20.22 port 52064 ssh2: ED25519 SHA256:xmarcos
+Dec  9 09:05:45 srv-app01 sshd[4143]: Invalid user postgres from 198.51.100.140 port 38015
+Dec  9 09:05:46 srv-app01 sshd[4144]: Failed password for invalid user postgres from 198.51.100.140 port 38015 ssh2
+Dec  9 09:10:02 srv-app01 sudo:      ana : TTY=pts/0 ; PWD=/home/ana ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  9 10:17:12 srv-app01 sshd[4167]: Invalid user oracle from 198.51.100.140 port 42403
+Dec  9 10:17:13 srv-app01 sshd[4168]: Failed password for invalid user oracle from 198.51.100.140 port 42403 ssh2
+Dec  9 10:28:10 srv-app01 sshd[4175]: Invalid user ubuntu from 203.0.113.201 port 32760
+Dec  9 10:28:11 srv-app01 sshd[4176]: Failed password for invalid user ubuntu from 203.0.113.201 port 32760 ssh2
+Dec  9 10:28:40 srv-app01 sshd[4131]: Invalid user pi from 198.51.100.9 port 39439
+Dec  9 10:28:41 srv-app01 sshd[4132]: Failed password for invalid user pi from 198.51.100.9 port 39439 ssh2
+Dec  9 11:00:00 srv-app01 sshd[4266]: Received disconnect from 10.0.20.15 port 51000:11: disconnected by user
+Dec  9 11:47:39 srv-app01 sshd[4157]: Invalid user test from 198.51.100.140 port 49669
+Dec  9 11:47:40 srv-app01 sshd[4158]: Failed password for invalid user test from 198.51.100.140 port 49669 ssh2
+Dec  9 12:13:05 srv-app01 sshd[4161]: Invalid user user from 192.0.2.11 port 54078
+Dec  9 12:13:06 srv-app01 sshd[4162]: Failed password for invalid user user from 192.0.2.11 port 54078 ssh2
+Dec  9 12:15:36 srv-app01 sshd[4159]: Invalid user pi from 192.0.2.11 port 55747
+Dec  9 12:15:37 srv-app01 sshd[4160]: Failed password for invalid user pi from 192.0.2.11 port 55747 ssh2
+Dec  9 12:20:05 srv-app01 sshd[4107]: Invalid user oracle from 203.0.113.201 port 39495
+Dec  9 12:20:06 srv-app01 sshd[4108]: Failed password for invalid user oracle from 203.0.113.201 port 39495 ssh2
+Dec  9 13:17:38 srv-app01 sshd[4121]: Invalid user postgres from 192.0.2.47 port 34331
+Dec  9 13:17:39 srv-app01 sshd[4122]: Failed password for invalid user postgres from 192.0.2.47 port 34331 ssh2
+Dec  9 13:30:05 srv-app01 sshd[4103]: Accepted publickey for ana from 10.0.20.15 port 58945 ssh2: ED25519 SHA256:xana
+Dec  9 14:02:11 srv-app01 sudo:   marcos : 3 incorrect password attempts ; TTY=pts/1 ; PWD=/home/marcos ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec  9 14:16:29 srv-app01 sshd[4119]: Invalid user guest from 192.0.2.47 port 37820
+Dec  9 14:16:30 srv-app01 sshd[4120]: Failed password for invalid user guest from 192.0.2.47 port 37820 ssh2
+Dec  9 14:35:00 srv-app01 sshd[4117]: Invalid user git from 192.0.2.11 port 49522
+Dec  9 14:35:01 srv-app01 sshd[4118]: Failed password for invalid user git from 192.0.2.11 port 49522 ssh2
+Dec  9 14:48:20 srv-app01 sshd[4155]: Invalid user oracle from 198.51.100.140 port 56754
+Dec  9 14:48:21 srv-app01 sshd[4156]: Failed password for invalid user oracle from 198.51.100.140 port 56754 ssh2
+Dec  9 15:47:54 srv-app01 sshd[4149]: Invalid user ftpuser from 198.51.100.9 port 39261
+Dec  9 15:47:55 srv-app01 sshd[4150]: Failed password for invalid user ftpuser from 198.51.100.9 port 39261 ssh2
+Dec  9 15:51:26 srv-app01 sshd[4127]: Invalid user user from 203.0.113.201 port 54663
+Dec  9 15:51:27 srv-app01 sshd[4128]: Failed password for invalid user user from 203.0.113.201 port 54663 ssh2
+Dec  9 15:56:30 srv-app01 sshd[4109]: Invalid user oracle from 198.51.100.9 port 36360
+Dec  9 15:56:31 srv-app01 sshd[4110]: Failed password for invalid user oracle from 198.51.100.9 port 36360 ssh2
+Dec  9 17:29:42 srv-app01 sshd[4129]: Invalid user git from 203.0.113.201 port 44767
+Dec  9 17:29:43 srv-app01 sshd[4130]: Failed password for invalid user git from 203.0.113.201 port 44767 ssh2
+Dec  9 17:55:05 srv-app01 sshd[4104]: Accepted publickey for deploy from 10.0.20.30 port 54717 ssh2: ED25519 SHA256:xdeploy
+Dec  9 17:58:30 srv-app01 sudo:   deploy : TTY=pts/2 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Dec  9 18:25:41 srv-app01 sshd[4105]: Invalid user oracle from 198.51.100.140 port 34421
+Dec  9 18:25:42 srv-app01 sshd[4106]: Failed password for invalid user oracle from 198.51.100.140 port 34421 ssh2
+Dec  9 18:29:52 srv-app01 sshd[4171]: Invalid user oracle from 192.0.2.11 port 45029
+Dec  9 18:29:53 srv-app01 sshd[4172]: Failed password for invalid user oracle from 192.0.2.11 port 45029 ssh2
+Dec  9 18:36:09 srv-app01 sshd[4145]: Invalid user guest from 192.0.2.47 port 49647
+Dec  9 18:36:10 srv-app01 sshd[4146]: Failed password for invalid user guest from 192.0.2.47 port 49647 ssh2
+Dec  9 21:24:53 srv-app01 sshd[4139]: Invalid user git from 192.0.2.47 port 30143
+Dec  9 21:24:54 srv-app01 sshd[4140]: Failed password for invalid user git from 192.0.2.47 port 30143 ssh2
+Dec  9 21:30:19 srv-app01 sshd[4153]: Invalid user postgres from 198.51.100.9 port 43436
+Dec  9 21:30:20 srv-app01 sshd[4154]: Failed password for invalid user postgres from 198.51.100.9 port 43436 ssh2
+Dec  9 22:48:07 srv-app01 sshd[4179]: Invalid user user from 198.51.100.140 port 53635
+Dec  9 22:48:08 srv-app01 sshd[4180]: Failed password for invalid user user from 198.51.100.140 port 53635 ssh2
+Dec  9 23:18:40 srv-app01 sshd[4265]: Accepted password for root from 192.0.2.150 port 55120 ssh2

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Analisador de logs de autenticação: força bruta, password spraying e login depois de falhas no auth.log do Linux e nos eventos de segurança do Windows. Nada é enviado." />
+    <meta name="theme-color" content="#f4efe6" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Analisador de logs de autenticação</title>
+  </head>
+  <body data-state="vazio">
+    <header class="top">
+      <img src="/favicon.svg" alt="" width="36" height="36" />
+      <div>
+        <h1 class="top__title">Analisador de logs de autenticação</h1>
+        <p class="top__lead">SSH, sudo e su do Linux · logons do Windows. Os arquivos são lidos <strong>no seu navegador</strong> e não são enviados a lugar nenhum.</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="load" aria-labelledby="load-title">
+        <h2 id="load-title" class="sr-only">Arquivos</h2>
+        <label class="drop" id="drop" for="files">
+          <input id="files" type="file" multiple accept=".log,.txt,.xml,.gz,.1,.2,.3,.4,text/plain,application/xml" />
+          <span class="drop__title">Arraste os logs aqui ou <u>escolha os arquivos</u></span>
+          <span class="drop__hint"><code>/var/log/auth.log</code> (Debian/Ubuntu), <code>/var/log/secure</code> (RHEL), saída do <code>journalctl</code>, rotacionados (<code>.1</code>, <code>.gz</code>) ou o XML do <code>wevtutil</code> no Windows</span>
+        </label>
+        <div class="load__row">
+          <span class="muted">Exemplos sintéticos:</span>
+          <button type="button" class="chip" data-example="auth.log">servidor Linux</button>
+          <button type="button" class="chip" data-example="seguranca-windows.xml">servidor Windows com RDP</button>
+          <details class="paste">
+            <summary>colar texto</summary>
+            <textarea id="paste" rows="6" spellcheck="false" placeholder="Cole aqui linhas do auth.log ou eventos XML"></textarea>
+            <button type="button" class="btn" id="paste-go">Analisar texto</button>
+          </details>
+        </div>
+        <details class="opts">
+          <summary>Ajustes da detecção</summary>
+          <div class="opts__grid">
+            <label>Ano do log <input id="opt-year" type="number" min="2000" max="2100" placeholder="automático" /><small>O syslog não grava o ano.</small></label>
+            <label>Força bruta: falhas <input id="opt-brute" type="number" min="2" value="10" /><small>do mesmo IP…</small></label>
+            <label>…em minutos <input id="opt-window" type="number" min="1" value="10" /></label>
+            <label>Spraying: usuários por IP <input id="opt-spray" type="number" min="2" value="5" /></label>
+            <label>Sucesso depois de falhas <input id="opt-after" type="number" min="1" value="5" /><small>falhas na hora anterior</small></label>
+            <label>Expediente <span class="pair"><input id="opt-h0" type="number" min="0" max="23" value="7" /> às <input id="opt-h1" type="number" min="1" max="24" value="20" /></span></label>
+          </div>
+        </details>
+        <div class="progress" id="progress" hidden><div class="progress__bar" id="progress-bar"></div><span id="progress-text">Lendo…</span></div>
+      </section>
+
+      <section class="results" id="results" hidden aria-live="polite">
+        <div class="files" id="files-info"></div>
+        <div class="tiles" id="tiles"></div>
+
+        <section class="block" aria-labelledby="alerts-title">
+          <div class="block__head"><h2 id="alerts-title">Alertas</h2><div class="sev-filter" id="sev-filter" role="group" aria-label="Filtrar por gravidade"></div></div>
+          <ol class="alerts" id="alerts"></ol>
+        </section>
+
+        <section class="block" aria-labelledby="chart-title">
+          <div class="block__head"><h2 id="chart-title">Tentativas ao longo do tempo</h2><div class="legend" id="legend"></div></div>
+          <div class="chart" id="chart"></div>
+          <details class="table-view"><summary>ver como tabela</summary><div id="chart-table"></div></details>
+        </section>
+
+        <div class="cols">
+          <section class="block" aria-labelledby="ips-title">
+            <div class="block__head">
+              <h2 id="ips-title">IPs</h2>
+              <label class="inline">Bloquear com <select id="fw"><option value="ufw">ufw</option><option value="iptables">iptables</option><option value="windows">Firewall do Windows</option></select></label>
+            </div>
+            <div class="scroll"><table class="tbl" id="ips"></table></div>
+          </section>
+          <section class="block" aria-labelledby="users-title">
+            <div class="block__head"><h2 id="users-title">Usuários</h2></div>
+            <div class="scroll"><table class="tbl" id="users"></table></div>
+          </section>
+        </div>
+
+        <section class="block" aria-labelledby="ok-title">
+          <div class="block__head"><h2 id="ok-title">Logins bem-sucedidos</h2></div>
+          <div class="scroll"><table class="tbl" id="successes"></table></div>
+        </section>
+
+        <section class="block" id="sudo-block" aria-labelledby="sudo-title" hidden>
+          <div class="block__head"><h2 id="sudo-title">Comandos com sudo</h2></div>
+          <div class="scroll"><table class="tbl" id="sudo"></table></div>
+        </section>
+
+        <div class="export">
+          <button type="button" class="btn" id="exp-md">Baixar relatório (.md)</button>
+          <button type="button" class="btn" id="exp-csv">IPs em CSV</button>
+          <button type="button" class="btn" id="exp-block">Copiar comandos de bloqueio</button>
+          <button type="button" class="btn btn--ghost" id="exp-json">JSON completo</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">Os exemplos são logs sintéticos com IPs reservados para documentação (RFC 5737). O resultado aponta indícios — confirme antes de bloquear ou acusar alguém.</footer>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
