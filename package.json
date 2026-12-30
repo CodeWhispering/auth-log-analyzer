@@ -16,7 +16,7 @@
   "bin": {
     "analisar-logs": "bin/analisar-logs.js"
   },
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "engines": {
     "node": ">=20"

@@ -2,7 +2,7 @@
 
 # Analisador de logs de autenticação
 
-[![Testes](https://github.com/NullVulp/auth-log-analyzer/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/auth-log-analyzer/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/auth-log-analyzer/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/auth-log-analyzer/actions/workflows/testes.yml)
 
 Lê os logs de login de um servidor e mostra o que importa: **força bruta**, **password spraying**, **login que deu certo depois de várias falhas do mesmo IP**, acesso direto como root, Área de Trabalho Remota aberta para a internet, senha errada no `sudo`, contas bloqueadas e logins fora do horário. Também traz o gráfico de tentativas por hora, o ranking de IPs e usuários e o comando para bloquear cada atacante (ufw, iptables ou Firewall do Windows).
 
